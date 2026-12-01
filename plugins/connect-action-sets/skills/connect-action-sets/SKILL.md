@@ -175,8 +175,8 @@ every on-disk manifest action set uses the wrapped form:
 <actionDefs xmlns="urn:idauto.net:dss:actiondef"><actionDef name="MyActionSet" returnsValue="false" description="...">...</actionDef></actionDefs>
 ```
 
-The `xmlns` goes on the **outer** element only. (connect-api `build`/`convert`/`write_action_set`/
-`json_to_xml` with `wrap=true` emits this correctly.)
+The `xmlns` goes on the **outer** element only. (The riadmin `connect_build`/`connect_convert`/
+`connect_write_action_set` tools emit this correctly.)
 
 A bare `<actionDef>` root appears only *inside* a `.dssproject` archive's `actions/` folder — you
 may encounter it when reading, but do not author new standalone files that way.
@@ -1080,8 +1080,8 @@ have been confirmed working via live testing against production action sets.
 > **Unverified ES6+ — do not use without a live test:** template literals (backticks), `const`/`let`,
 > destructuring, optional chaining (`?.`), nullish coalescing (`??`), spread/rest (`...`),
 > async/await, `class`, `Promise`. Stick to `var`, `function`, and string concatenation for these
-> cases. (Note: some external lint tooling — connect-api `expr.py` —
-> flags even arrow functions as errors; that specific rule is a confirmed false positive. Arrows work.)
+> cases. (Note: some external lint tooling flags even arrow functions as errors;
+> that specific rule is a confirmed false positive. Arrows work.)
 
 ### Arrow functions
 
